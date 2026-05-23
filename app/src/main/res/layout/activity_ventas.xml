@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ventas del día"
+        android:textSize="20sp"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tvTotalVentas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total de ventas: 14"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvEfectivoVentas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Efectivo: $5,000"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ventas canceladas"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvTotalCanceladas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total de ventas canceladas: 0"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvEfectivoCancelado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Efectivo: $3,000"/>
+
+</LinearLayout>
